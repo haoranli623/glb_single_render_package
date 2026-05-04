@@ -19,7 +19,8 @@ python render_one_glb_to_mp4.py \
   --fps 24 \
   --res-x 960 \
   --res-y 540 \
-  --max-frames 16
+  --max-frames 16 \
+  --ffmpeg-threads 4
 ```
 
 `--work-dir` is a temporary folder for rendered PNG frames. It is removed after success unless `--keep-frames` is set.
